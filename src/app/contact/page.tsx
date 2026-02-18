@@ -113,8 +113,8 @@ export default function ContactPage() {
         </form>
         <p className="mt-6 text-sm text-foreground/70">
           Prefer email?{" "}
-          <a href="mailto:hello@example.com" className="text-accent font-semibold hover:underline">
-            hello@example.com
+          <a href="mailto:edf1247@gmail.com" className="text-accent font-semibold hover:underline">
+            edf1247@gmail.com
           </a>
         </p>
       </div>

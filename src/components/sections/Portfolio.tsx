@@ -9,6 +9,7 @@ const demos = [
     title: "Roofing Experts",
     description: "Full roofing company site with services, gallery, testimonials, and financing info.",
     liveUrl: "https://roofing-demo-site.vercel.app/",
+    displayUrl: "yourbusiness.com",
     previewLabel: "Roofing",
   },
   {
@@ -17,6 +18,7 @@ const demos = [
     title: "Providence Elite Heating & Cooling",
     description: "HVAC service site with emergency CTAs, service areas, and customer reviews.",
     liveUrl: "https://hvac-demo-site-rho.vercel.app/",
+    displayUrl: "yourbusiness.com",
     previewLabel: "HVAC",
   },
   {
@@ -25,11 +27,12 @@ const demos = [
     title: "Providence PlumbPro",
     description: "Licensed plumbing contractor site with services, project gallery, and testimonials.",
     liveUrl: "https://plumbing-gamma-five.vercel.app/",
+    displayUrl: "yourbusiness.com",
     previewLabel: "Plumbing",
   },
 ];
 
-function SiteEmbed({ url, label }: { url: string; label: string }) {
+function SiteEmbed({ url, displayUrl, label }: { url: string; displayUrl: string; label: string }) {
   return (
     <div className="relative w-full aspect-[16/10] bg-gray-100 rounded-t-lg overflow-hidden border-b border-gray-200 group">
       {/* Browser chrome */}
@@ -41,7 +44,7 @@ function SiteEmbed({ url, label }: { url: string; label: string }) {
         </div>
         <div className="flex-1 mx-2">
           <div className="bg-white rounded-md px-2 py-1 text-[10px] text-gray-500 truncate">
-            {url.replace("https://", "").replace("/", "")}
+            {displayUrl}
           </div>
         </div>
       </div>
@@ -65,13 +68,13 @@ export function Portfolio() {
   return (
     <Section
       id="portfolio"
-      title="Sites we’ve built for contractors like you"
-      subtitle="Click through to see live examples. Find your trade—imagine your site."
+      title="Here are demo sites we've built to showcase our work."
+      subtitle="Click through to see live examples."
     >
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {demos.map((demo) => (
           <Card key={demo.id} className="flex flex-col overflow-hidden">
-            <SiteEmbed url={demo.liveUrl} label={demo.previewLabel} />
+            <SiteEmbed url={demo.liveUrl} displayUrl={demo.displayUrl} label={demo.previewLabel} />
             <div className="p-5 flex flex-col flex-1">
               <span className="text-xs font-semibold uppercase tracking-wide text-accent">
                 {demo.industry}

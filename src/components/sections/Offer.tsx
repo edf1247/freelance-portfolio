@@ -20,10 +20,6 @@ export function Offer() {
           <li>Fast turnaround—usually within a few days</li>
           <li>No obligation to buy; you decide after you see it</li>
         </ul>
-        <p>
-          It’s the same offer we use in our outreach. Land here from an email?
-          This is what we meant—and you can claim it below.
-        </p>
       </div>
       <div className="mt-10 flex justify-center">
         <Button href="/contact" variant="primary" size="lg">

@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/Button";
 const packages = [
   {
     name: "Basic",
-    price: "$500",
-    description: "Good for very small operations that just need a web presence.",
+    price: "$100",
+    description: "Good for small operations that just need a web presence.",
     features: [
       "One-page site",
       "Mobile responsive",
@@ -18,7 +18,7 @@ const packages = [
   },
   {
     name: "Standard",
-    price: "$1,200",
+    price: "$250",
     description: "Our most popular tier—everything most contractors need.",
     features: [
       "3–5 pages (Home, Services, About, Contact)",
@@ -32,7 +32,7 @@ const packages = [
   },
   {
     name: "Premium",
-    price: "$2,500",
+    price: "$500",
     description: "For established businesses that want a more hands-off experience.",
     features: [
       "Everything in Standard",
@@ -50,8 +50,8 @@ export function Pricing() {
   return (
     <Section
       id="pricing"
-      title="Simple, clear pricing"
-      subtitle="Contractors are practical. Here’s a ballpark—we’ll confirm details when you reach out."
+      title="Pricing"
+      subtitle="These are estimates for our services."
     >
       <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {packages.map((pkg) => (
@@ -91,7 +91,7 @@ export function Pricing() {
         <h3 className="font-bold text-foreground">Monthly maintenance add-on — $50/mo</h3>
         <p className="mt-2 text-foreground/80 text-sm">
           Available with any tier. Covers hosting, updates, minor edits, and keeping
-          things running so you can focus on your trade.
+          things running.
         </p>
         <Button href="/contact" variant="outline" className="mt-4">
           Add maintenance to your package
